@@ -165,7 +165,7 @@
     "knip": "^6.11.0",
     "lint-staged": "^16.4.0",
     "openapi-typescript": "^7.13.0",
-    "parse5": "^8.0.1",
+    "parse5": "^8.1.1",
     "plop": "^4.0.5",
     "prettier": "^3.8.2",
     "tsc-files": "^1.1.4",
